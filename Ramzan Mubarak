@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramzan Eid Mubarak</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #fff8e7, #ffffff, #ecfdf5);
+      color: #1f2937;
+    }
+    .hero {
+      text-align: center;
+      padding: 70px 20px;
+      background: linear-gradient(135deg, rgba(16,185,129,0.15), rgba(251,191,36,0.15));
+    }
+    .badge {
+      display: inline-block;
+      background: white;
+      padding: 10px 18px;
+      border-radius: 30px;
+      border: 1px solid #f3d58a;
+      margin-bottom: 20px;
+      font-size: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .arabic-title {
+      font-size: 30px;
+      color: #a16207;
+      margin-bottom: 10px;
+      font-family: 'Times New Roman', serif;
+    }
+    h1 {
+      font-size: 42px;
+      line-height: 1.3;
+      margin-bottom: 16px;
+    }
+    h1 span { color: #059669; }
+    .hero p {
+      max-width: 760px;
+      margin: auto;
+      font-size: 18px;
+      color: #475569;
+      line-height: 1.8;
+    }
+    .buttons {
+      margin-top: 28px;
+    }
+    .buttons a {
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 16px;
+      margin: 8px;
+      display: inline-block;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn-primary {
+      background: #059669;
+      color: white;
+    }
+    .btn-secondary {
+      background: white;
+      color: #1e293b;
+      border: 1px solid #facc15;
+    }
+    .buttons a:hover { transform: scale(1.05); }
+
+    .section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+    .section-title h2 {
+      font-size: 34px;
+      margin-bottom: 10px;
+    }
+    .section-title p {
+      color: #64748b;
+      font-size: 17px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card {
+      background: white;
+      padding: 24px;
+      border-radius: 24px;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.07);
+      border: 1px solid #f1f5f9;
+      transition: 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    .icon {
+      font-size: 38px;
+      margin-bottom: 12px;
+    }
+
+    .dua-card {
+      background: linear-gradient(to bottom, #ffffff, #ecfdf5);
+      border: 1px solid #bbf7d0;
+    }
+    .dua-arabic {
+      font-size: 28px;
+      text-align: right;
+      color: #047857;
+      line-height: 1.8;
+      font-weight: bold;
+      margin-bottom: 12px;
+      font-family: 'Times New Roman', serif;
+    }
+    .transliteration {
+      font-style: italic;
+      margin-bottom: 10px;
+      color: #334155;
+    }
+
+    .gift-card {
+      text-align: center;
+      background: linear-gradient(to bottom, #fffdf5, #fef3c7);
+      border: 1px solid #f3d58a;
+      position: relative;
+      overflow: hidden;
+    }
+    .gift-card::before {
+      content: "";
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      width: 90px;
+      height: 90px;
+      background: rgba(251,191,36,0.18);
+      border-radius: 50%;
+    }
+    .gift-card::after {
+      content: "";
+      position: absolute;
+      bottom: -25px;
+      left: -25px;
+      width: 100px;
+      height: 100px;
+      background: rgba(16,185,129,0.12);
+      border-radius: 50%;
+    }
+
+    .gift-btn {
+      margin-top: 16px;
+      background: linear-gradient(to right, #fbbf24, #f59e0b);
+      border: none;
+      padding: 12px 18px;
+      border-radius: 14px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+      position: relative;
+      z-index: 2;
+    }
+    .gift-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .eid-banner {
+      max-width: 900px;
+      margin: 30px auto 70px;
+      background: linear-gradient(to right, #059669, #fbbf24);
+      color: white;
+      text-align: center;
+      padding: 50px 25px;
+      border-radius: 35px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    }
+    .eid-banner .arabic {
+      font-size: 30px;
+      margin-bottom: 10px;
+      font-family: 'Times New Roman', serif;
+    }
+    .eid-banner h2 {
+      font-size: 38px;
+      margin-bottom: 14px;
+    }
+    .eid-banner p {
+      font-size: 18px;
+      line-height: 1.9;
+      max-width: 720px;
+      margin: auto;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 32px; }
+      .section-title h2 { font-size: 28px; }
+      .eid-banner h2 { font-size: 30px; }
+      .arabic-title { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="badge">🌙 Ramzan Mubarak • Eid Special</div>
+    <div class="arabic-title">السلام عليكم ورحمة الله وبركاته</div>
+    <h1>Ramzan aur Eid ki <span>khushiyon</span> se bhari website</h1>
+    <p>
+      Ek pyari si digital mehfil jahan acchi baatein, duayein aur unique eidi gift box
+      dekhkar har visitor khush ho jaye.
+    </p>
+    <div class="buttons">
+      <a href="#duas" class="btn-primary">Duayein Dekho</a>
+      <a href="#gifts" class="btn-secondary">Eidi Gifts</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Acchi Acchi Baatein</h2>
+      <p>Jo padh kar dil ko sukoon aur chehre par muskurahat aa jaye.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="icon">🌸</div><p>Ramzan hame sabr, shukr aur mohabbat sikhata hai.</p></div>
+      <div class="card"><div class="icon">🌸</div><p>Eid sirf khushi ka din nahi, balki shukr ka paigham hai.</p></div>
+      <div class="card"><div class="icon">🌸</div><p>Jo dil dusron ko khush karta hai, wahi asal mein sabse ameer hota hai.</p></div>
+      <div class="card"><div class="icon">🌸</div><p>Dua, mohabbat aur muskurahat — yehi sabse khoobsurat eidi hai.</p></div>
+      <div class="card"><div class="icon">🌸</div><p>Ramzan ke baad bhi apni namaz aur achhe akhlaq ko saath rakho.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="duas">
+    <div class="section-title">
+      <h2>Pyari Duayein</h2>
+      <p>Ramzan aur Eid ke mauqe par dil se padhne wali duayein.</p>
+    </div>
+    <div class="grid">
+      <div class="card dua-card">
+        <h3>Ramzan ki Dua</h3>
+        <div class="dua-arabic">اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ</div>
+        <div class="transliteration">Allahumma a'inni ala zikrika wa shukrika wa husni ibadatik</div>
+        <p>Ae Allah, mujhe apne zikr, shukr aur behtareen ibadat ki taufeeq de.</p>
+      </div>
+
+      <div class="card dua-card">
+        <h3>Eid ki Dua</h3>
+        <div class="dua-arabic">تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ</div>
+        <div class="transliteration">Taqabbalallahu minna wa minkum</div>
+        <p>Allah ham sab ki ibadat aur nekiyan qubool farmaaye.</p>
+      </div>
+
+      <div class="card dua-card">
+        <h3>Barkat ki Dua</h3>
+        <div class="dua-arabic">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً</div>
+        <div class="transliteration">Rabbana atina fid-dunya hasanah wa fil-akhirati hasanah</div>
+        <p>Ae hamare Rab, hame duniya aur aakhirat dono mein bhalai ata farma.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gifts">
+    <div class="section-title">
+      <h2>Unique Eidi Gift Section</h2>
+      <p>Thoda stylish, thoda Arabic touch aur thoda surprise feel.</p>
+    </div>
+    <div class="grid">
+      <div class="card gift-card">
+        <div class="icon">🎁</div>
+        <h3>Golden Eidi Box</h3>
+        <p>Ek khaas festive surprise box jo click karte hi pyara message de.</p>
+        <button class="gift-btn" onclick="showGift('🎉 Mubarak ho! Aapko pyar bhari eidi mili hai!')">Open Surprise</button>
+      </div>
+
+      <div class="card gift-card">
+        <div class="icon">💌</div>
+        <h3>Dua Card</h3>
+        <p>Ek roohani card jo Eid ki dua aur khushi ka paigham de.</p>
+        <button class="gift-btn" onclick="showGift('🤲 Allah aapki har dua qubool farmaye. Eid Mubarak!')">Open Card</button>
+      </div>
+
+      <div class="card gift-card">
+        <div class="icon">✨</div>
+        <h3>Moonlight Blessing</h3>
+        <p>Ek glowing blessing token jo visitor ko special feel karaye.</p>
+        <button class="gift-btn" onclick="showGift('✨ Aapki zindagi barkat, sehat aur khushiyon se bhar jaye!')">Get Blessing</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="eid-banner">
+    <div class="arabic">تقبل الله منا ومنكم</div>
+    <h2>Eid Mubarak ✨</h2>
+    <p>
+      Allah aapki zindagi ko sukoon, barkat, sehat aur khushiyon se bhar de.
+      Ramzan ki ibadat qubool ho aur Eid aapke liye rehmaton ka paigham ban kar aaye.
+    </p>
+  </div>
+
+  <script>
+    function showGift(message) {
+      alert(message);
+    }
+  </script>
+
+</body>
+</html>
